@@ -141,22 +141,6 @@ Example tables:
 
 ---
 
-## 📸 Project Screenshots
-
-### Databricks Catalog Structure
-
-![Catalog Structure](screenshots/catalog_structure.png)
-
-### Project Workspace
-
-![Workspace](screenshots/project_workspace.png)
-
-### Pipeline Execution
-
-![Pipeline](screenshots/pipeline_execution.png)
-
----
-
 ## 🚀 Key Features
 
 * Implementation of **Medallion Architecture**
