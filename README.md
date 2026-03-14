@@ -145,15 +145,15 @@ Example tables:
 
 ### Databricks Catalog Structure
 
-![Catalog](screenshots/catalog_structure.png)
+![Catalog Structure](screenshots/catalog_structure.png)
 
 ### Project Workspace
 
-![Workspace](screenshots/project_structure.png)
+![Workspace](screenshots/project_workspace.png)
 
 ### Pipeline Execution
 
-![Pipeline](screenshots/bronze_pipeline_execution.png)
+![Pipeline](screenshots/pipeline_execution.png)
 
 ---
 
